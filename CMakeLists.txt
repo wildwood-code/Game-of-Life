@@ -1,6 +1,4 @@
 #*******************************************************************************
-#  Unlicensed. Free for usage without warranty, expressed or implied
-#
 #  Implementation of Conway's Game of Life
 #
 #  Filename   : CMakeLists.txt
@@ -12,9 +10,13 @@
 #    This file specifies the CMake sources and target, and CPack info.
 #
 #  Change log:
-#    2026-09-26  KSM  Created
+#    2026-09-26  KSM  v1.0.0 initial commit
+#    2026-12-31  KSM  v1.0.1 minor changes to how .ico loaded, updated © 2027
 #
-#  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
+#  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+#
+#  Licensed under the MIT License. See the LICENSE file in the project root
+#  for full license information.
 #*******************************************************************************
 
 # ==========================================
@@ -24,7 +26,7 @@
 cmake_minimum_required(VERSION 3.15)
 
 # Set the internal project identifier
-project(GameOfLife VERSION 1.0.0 LANGUAGES CXX)
+project(GameOfLife VERSION 1.0.1 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -78,7 +80,7 @@ if(MSVC)
 endif()
 
 # Include directory helper for the subdirectory files
-target_include_directories(GameOfLife PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/app/generated")
+#target_include_directories(GameOfLife PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/app/generated")
 target_include_directories(GameOfLife PRIVATE "${CMAKE_CURRENT_BINARY_DIR}")
 
 # Link the compiled wxWidgets libraries to your executable
@@ -113,6 +115,7 @@ include(CPack)
 
 
 #*******************************************************************************
-#  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-#  Unlicensed. Free for usage without warranty, expressed or implied
+#  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+#  Licensed under the MIT License. See the LICENSE file in the project root
+#  for full license information.
 #*******************************************************************************

@@ -1,6 +1,4 @@
 /*******************************************************************************
-*  Unlicensed. Free for usage without warranty, expressed or implied
-*
 *  Implementation of Conway's Game of Life
 *
 *  Filename   : size_dialog.h
@@ -14,8 +12,11 @@
 *  Change log:
 *    2026-09-29  KSM  Created
 *
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-* ******************************************************************************/
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+*******************************************************************************/
 
 #pragma once
 
@@ -57,6 +58,7 @@ class dlgGetGridSize : public wxDialog
 
 
 /*******************************************************************************
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-*  Unlicensed. Free for usage without warranty, expressed or implied
-********************************************************************************/
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+*******************************************************************************/

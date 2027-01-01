@@ -1,6 +1,4 @@
 /*******************************************************************************
-*  Unlicensed. Free for usage without warranty, expressed or implied
-*
 *  Implementation of Conway's Game of Life
 *
 *  Filename   : app_config.h
@@ -15,8 +13,11 @@
 *    2026-09-21  KSM  Created
 *    2026-09-24  KSM  Moved standard types and preset games into this file
 *
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-* ******************************************************************************/
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+*******************************************************************************/
 
 #pragma once
 
@@ -25,9 +26,6 @@
 
 namespace AppConfig
 {
-    // version information
-    ////// inline constexpr char VERSION[] = "1.0";
-
     // game settings
     inline constexpr int INITIAL_GAME_INDEX = 0;
 
@@ -72,6 +70,7 @@ namespace AppConfig
 
 
 /*******************************************************************************
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-*  Unlicensed. Free for usage without warranty, expressed or implied
-********************************************************************************/
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+*******************************************************************************/

@@ -1,6 +1,4 @@
 /*******************************************************************************
-*  Unlicensed. Free for usage without warranty, expressed or implied
-*
 *  Implementation of Conway's Game of Life
 *
 *  Filename   : about.cpp
@@ -14,8 +12,11 @@
 *  Change log:
 *    2026-09-25  KSM  Created
 *
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-* ******************************************************************************/
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+*******************************************************************************/
 
 #include "about.h"
 #include "app_config.h"
@@ -29,7 +30,7 @@ void show_about_dialog()
     wxAboutDialogInfo info;
     info.SetName("Conway's Game of Life");
     info.SetVersion(VERSION_STRING);
-    info.SetCopyright(CGOL_STRING::FromUTF8("Copyright \u00A9 2026 Kerry S Martin"));
+    info.SetCopyright(CGOL_STRING::FromUTF8("Copyright \u00A9 2027 Kerry S Martin"));
     info.AddDeveloper("Kerry S Martin");
     info.SetWebSite("mailto:wssm243@gmail.com?subject=CGOL", "Contact the Author via Email");
     info.SetLicense(
@@ -60,6 +61,7 @@ void show_about_dialog()
 
 
 /*******************************************************************************
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-*  Unlicensed. Free for usage without warranty, expressed or implied
-********************************************************************************/
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+*******************************************************************************/

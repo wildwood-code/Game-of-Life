@@ -1,6 +1,4 @@
 /*******************************************************************************
-*  Unlicensed. Free for usage without warranty, expressed or implied
-*
 *  Implementation of Conway's Game of Life
 *
 *  Filename   : main.cpp
@@ -16,8 +14,11 @@
 *  Change log:
 *    2026-09-20  KSM  Created
 *
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-* ******************************************************************************
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+********************************************************************************
 * TODO: Feature and bug-fix request
 *  Light/dark themes?
 * ******************************************************************************/
@@ -52,6 +53,7 @@ wxIMPLEMENT_APP(wxApp_CGOL);
 
 
 /*******************************************************************************
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-*  Unlicensed. Free for usage without warranty, expressed or implied
-********************************************************************************/
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+*******************************************************************************/

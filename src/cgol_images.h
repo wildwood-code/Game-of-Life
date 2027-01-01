@@ -1,6 +1,4 @@
 /*******************************************************************************
-*  Unlicensed. Free for usage without warranty, expressed or implied
-*
 *  Implementation of Conway's Game of Life
 *
 *  Filename   : cgol_images.h
@@ -14,8 +12,11 @@
 *  Change log:
 *    2026-09-21  KSM  Created
 *
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-* ******************************************************************************/
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+*******************************************************************************/
 
 #pragma once
 
@@ -25,24 +26,6 @@
 // helper functions to make loading these images easier
 wxBitmap get_bitmap(unsigned char const bitmap[], size_t length);
 wxIcon   get_icon(unsigned char const bitmap[], size_t length);
-
-unsigned char CGOL_game_icon_16x16[];
-#define LEN_CGOL_game_icon_16x16 2276
-
-unsigned char CGOL_game_icon_24x24[];
-#define LEN_CGOL_game_icon_24x24 2358
-
-unsigned char CGOL_game_icon_32x32[];
-#define LEN_CGOL_game_icon_32x32 2395
-
-unsigned char CGOL_game_icon_48x48[];
-#define LEN_CGOL_game_icon_48x48 2473
-
-unsigned char CGOL_game_icon_128x128[];
-#define LEN_CGOL_game_icon_128x128 2786
-
-unsigned char CGOL_game_icon_256x256[];
-#define LEN_CGOL_game_icon_256x256 3305
 
 unsigned char image_play[];
 #define LEN_IMAGE_PLAY 2327
@@ -76,6 +59,7 @@ unsigned char image_about[];
 
 
 /*******************************************************************************
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-*  Unlicensed. Free for usage without warranty, expressed or implied
-********************************************************************************/
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+*******************************************************************************/

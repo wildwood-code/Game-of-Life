@@ -1,6 +1,4 @@
 /*******************************************************************************
-*  Unlicensed. Free for usage without warranty, expressed or implied
-*
 *  Implementation of Conway's Game of Life
 *
 *  Filename   : cgol_frame.cpp
@@ -13,9 +11,13 @@
 *
 *  Change log:
 *    2026-09-21  KSM  Created
+*    2026-12-31  KSM  SetIcons() from resource .ico rather than raw bitmaps
 *
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-* ******************************************************************************/
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+*******************************************************************************/
 
 #include "app_config.h"
 #include "cgol_frame.h"
@@ -91,14 +93,7 @@ wxFrame_CGOL::wxFrame_CGOL(CGOL_STRING filename)
     pnlGrid->register_functions(m_fnUpdateStatus, m_fnShowMessage);
 
     // --- set the application icons ---
-    wxIconBundle app_icons = wxIconBundle();
-    app_icons.AddIcon(get_icon(CGOL_game_icon_16x16, LEN_CGOL_game_icon_16x16));
-    app_icons.AddIcon(get_icon(CGOL_game_icon_24x24, LEN_CGOL_game_icon_24x24));
-    app_icons.AddIcon(get_icon(CGOL_game_icon_32x32, LEN_CGOL_game_icon_32x32));
-    app_icons.AddIcon(get_icon(CGOL_game_icon_48x48, LEN_CGOL_game_icon_48x48));
-    app_icons.AddIcon(get_icon(CGOL_game_icon_128x128, LEN_CGOL_game_icon_128x128));
-    app_icons.AddIcon(get_icon(CGOL_game_icon_256x256, LEN_CGOL_game_icon_256x256));
-    SetIcons(app_icons);
+    SetIcons(wxIconBundle("#1", nullptr));
 
     // --- load all tool images ---
     bitmap_play = get_bitmap(image_play, LEN_IMAGE_PLAY);
@@ -922,6 +917,7 @@ int wxFrame_CGOL::get_timer_ms(int slider)
 
 
 /*******************************************************************************
-*  Copyright © 2026 Kerry S Martin, wssm243@gmail.com
-*  Unlicensed. Free for usage without warranty, expressed or implied
-********************************************************************************/
+*  Copyright © 2027 Kerry S Martin, wssm243@gmail.com
+*  Licensed under the MIT License. See the LICENSE file in the project root
+*  for full license information.
+*******************************************************************************/
